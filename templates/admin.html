@@ -1,0 +1,9 @@
+<h2>Admin Dashboard</h2>
+<a href="/logout">Logout</a>
+
+{% for msg in messages %}
+  <div>
+    <strong>{{ msg.name }}</strong> ({{ msg.email }})
+    <p>{{ msg.message }}</p>
+  </div>
+{% endfor %}
